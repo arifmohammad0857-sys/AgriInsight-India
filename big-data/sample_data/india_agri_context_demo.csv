@@ -1,0 +1,41 @@
+State,Crop_Year,Annual_Rainfall_mm,Irrigation_Coverage_Pct,Dominant_Soil_Type,Avg_Temp_C
+Uttar Pradesh,2022,845,81.4,Alluvial,25.8
+Uttar Pradesh,2023,812,82.1,Alluvial,26.1
+Punjab,2022,615,98.6,Alluvial,24.4
+Punjab,2023,640,98.8,Alluvial,24.7
+Maharashtra,2022,1180,22.5,Black Cotton (Regur),27.2
+Maharashtra,2023,1045,23.1,Black Cotton (Regur),27.6
+West Bengal,2022,1690,56.2,Alluvial & Red,26.5
+West Bengal,2023,1610,56.8,Alluvial & Red,26.9
+Madhya Pradesh,2022,1020,44.8,Black & Mixed Red,25.6
+Madhya Pradesh,2023,980,46.0,Black & Mixed Red,26.0
+Haryana,2022,555,91.2,Alluvial & Arid,25.1
+Haryana,2023,590,91.5,Alluvial & Arid,25.3
+Gujarat,2022,820,49.0,Black & Sandy Loam,27.8
+Gujarat,2023,785,50.2,Black & Sandy Loam,28.1
+Karnataka,2022,1260,34.5,Red & Laterite,25.4
+Karnataka,2023,1120,35.1,Red & Laterite,25.9
+Tamil Nadu,2022,990,58.4,Red Loam & Coastal,28.4
+Tamil Nadu,2023,945,59.0,Red Loam & Coastal,28.7
+Andhra Pradesh,2022,965,52.1,Red & Deltaic Alluvial,28.0
+Andhra Pradesh,2023,920,52.8,Red & Deltaic Alluvial,28.3
+Telangana,2022,1030,48.5,Red & Black,27.5
+Telangana,2023,975,49.4,Red & Black,27.8
+Rajasthan,2022,495,38.4,Desert & Sandy,27.4
+Rajasthan,2023,530,39.1,Desert & Sandy,27.6
+Bihar,2022,1140,68.2,Gangetic Alluvial,25.9
+Bihar,2023,1095,69.0,Gangetic Alluvial,26.2
+Odisha,2022,1485,36.8,Red & Laterite,27.1
+Odisha,2023,1420,37.5,Red & Laterite,27.4
+Chhattisgarh,2022,1340,33.2,Red & Yellow,26.3
+Chhattisgarh,2023,1290,34.0,Red & Yellow,26.6
+Jharkhand,2022,1210,19.8,Red & Laterite,25.2
+Jharkhand,2023,1175,20.5,Red & Laterite,25.5
+Assam,2022,2240,15.6,Alluvial & Forest,24.1
+Assam,2023,2180,16.2,Alluvial & Forest,24.4
+Kerala,2022,2820,21.4,Laterite & Coastal,27.3
+Kerala,2023,2690,21.9,Laterite & Coastal,27.6
+Uttarakhand,2022,1490,48.0,Mountain & Sub-Himalayan,20.5
+Uttarakhand,2023,1450,48.6,Mountain & Sub-Himalayan,20.8
+Himachal Pradesh,2022,1240,22.4,Mountain & Loam,18.2
+Himachal Pradesh,2023,1210,23.0,Mountain & Loam,18.5

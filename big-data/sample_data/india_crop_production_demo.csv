@@ -1,0 +1,256 @@
+State,District,Crop_Year,Season,Crop,Area,Production,Yield
+Uttar Pradesh,Lakhimpur Kheri,2016,Whole Year,Sugarcane,245000,18620000,76.00
+Uttar Pradesh,Lakhimpur Kheri,2017,Whole Year,Sugarcane,252000,19404000,77.00
+Uttar Pradesh,Lakhimpur Kheri,2018,Whole Year,Sugarcane,258000,20124000,78.00
+Uttar Pradesh,Lakhimpur Kheri,2019,Whole Year,Sugarcane,260000,20540000,79.00
+Uttar Pradesh,Lakhimpur Kheri,2020,Whole Year,Sugarcane,264000,21120000,80.00
+Uttar Pradesh,Lakhimpur Kheri,2021,Whole Year,Sugarcane,268000,21708000,81.00
+Uttar Pradesh,Lakhimpur Kheri,2022,Whole Year,Sugarcane,271000,22222000,82.00
+Uttar Pradesh,Lakhimpur Kheri,2023,Whole Year,Sugarcane,275000,22825000,83.00
+Uttar Pradesh,Meerut,2016,Rabi,Wheat,108000,442800,4.10
+Uttar Pradesh,Meerut,2017,Rabi,Wheat,110000,462000,4.20
+Uttar Pradesh,Meerut,2018,Rabi,Wheat,112000,470400,4.20
+Uttar Pradesh,Meerut,2019,Rabi,Wheat,114000,490200,4.30
+Uttar Pradesh,Meerut,2020,Rabi,Wheat,115000,506000,4.40
+Uttar Pradesh,Meerut,2021,Rabi,Wheat,116500,512600,4.40
+Uttar Pradesh,Meerut,2022,Rabi,Wheat,118000,531000,4.50
+Uttar Pradesh,Meerut,2023,Rabi,Wheat,119000,547400,4.60
+Uttar Pradesh,Gorakhpur,2018,Kharif,Rice,145000,391500,2.70
+Uttar Pradesh,Gorakhpur,2019,Kharif,Rice,148000,414400,2.80
+Uttar Pradesh,Gorakhpur,2020,Kharif,Rice,151000,437900,2.90
+Uttar Pradesh,Gorakhpur,2021,Kharif,Rice,153000,459000,3.00
+Uttar Pradesh,Gorakhpur,2022,Kharif,Rice,155000,465000,3.00
+Uttar Pradesh,Gorakhpur,2023,Kharif,Rice,157000,486700,3.10
+Uttar Pradesh,Agra,2020,Rabi,Pulses,42000,46200,1.10
+Uttar Pradesh,Agra,2021,Rabi,Pulses,44000,50600,1.15
+Uttar Pradesh,Agra,2022,Rabi,Pulses,45000,54000,1.20
+Uttar Pradesh,Agra,2023,Rabi,Pulses,46500,55800,1.20
+Uttar Pradesh,Bareilly,2020,Zaid,Maize,38000,106400,2.80
+Uttar Pradesh,Bareilly,2021,Zaid,Maize,39500,114550,2.90
+Uttar Pradesh,Bareilly,2022,Zaid,Maize,41000,123000,3.00
+Uttar Pradesh,Bareilly,2023,Zaid,Maize,42500,131750,3.10
+Punjab,Ludhiana,2016,Rabi,Wheat,254000,1270000,5.00
+Punjab,Ludhiana,2017,Rabi,Wheat,256000,1305600,5.10
+Punjab,Ludhiana,2018,Rabi,Wheat,255000,1326000,5.20
+Punjab,Ludhiana,2019,Rabi,Wheat,257000,1310700,5.10
+Punjab,Ludhiana,2020,Rabi,Wheat,258000,1341600,5.20
+Punjab,Ludhiana,2021,Rabi,Wheat,259000,1372700,5.30
+Punjab,Ludhiana,2022,Rabi,Wheat,260000,1352000,5.20
+Punjab,Ludhiana,2023,Rabi,Wheat,261000,1409400,5.40
+Punjab,Sangrur,2016,Kharif,Rice,280000,1232000,4.40
+Punjab,Sangrur,2017,Kharif,Rice,284000,1278000,4.50
+Punjab,Sangrur,2018,Kharif,Rice,288000,1324800,4.60
+Punjab,Sangrur,2019,Kharif,Rice,290000,1334000,4.60
+Punjab,Sangrur,2020,Kharif,Rice,292000,1372400,4.70
+Punjab,Sangrur,2021,Kharif,Rice,295000,1416000,4.80
+Punjab,Sangrur,2022,Kharif,Rice,297000,1425600,4.80
+Punjab,Sangrur,2023,Kharif,Rice,299000,1465100,4.90
+Punjab,Bathinda,2018,Kharif,Cotton,120000,324000,2.70
+Punjab,Bathinda,2019,Kharif,Cotton,118000,306800,2.60
+Punjab,Bathinda,2020,Kharif,Cotton,112000,291200,2.60
+Punjab,Bathinda,2021,Kharif,Cotton,108000,237600,2.20
+Punjab,Bathinda,2022,Kharif,Cotton,104000,218400,2.10
+Punjab,Bathinda,2023,Kharif,Cotton,101000,202000,2.00
+Punjab,Hoshiarpur,2020,Zaid,Maize,62000,229400,3.70
+Punjab,Hoshiarpur,2021,Zaid,Maize,64000,243200,3.80
+Punjab,Hoshiarpur,2022,Zaid,Maize,65000,253500,3.90
+Punjab,Hoshiarpur,2023,Zaid,Maize,66000,264000,4.00
+Maharashtra,Kolhapur,2018,Whole Year,Sugarcane,165000,14520000,88.00
+Maharashtra,Kolhapur,2019,Whole Year,Sugarcane,168000,14952000,89.00
+Maharashtra,Kolhapur,2020,Whole Year,Sugarcane,172000,15480000,90.00
+Maharashtra,Kolhapur,2021,Whole Year,Sugarcane,175000,15925000,91.00
+Maharashtra,Kolhapur,2022,Whole Year,Sugarcane,178000,16376000,92.00
+Maharashtra,Kolhapur,2023,Whole Year,Sugarcane,180000,16740000,93.00
+Maharashtra,Yavatmal,2018,Kharif,Cotton,405000,850500,2.10
+Maharashtra,Yavatmal,2019,Kharif,Cotton,410000,697000,1.70
+Maharashtra,Yavatmal,2020,Kharif,Cotton,418000,794200,1.90
+Maharashtra,Yavatmal,2021,Kharif,Cotton,422000,633000,1.50
+Maharashtra,Yavatmal,2022,Kharif,Cotton,425000,892500,2.10
+Maharashtra,Yavatmal,2023,Kharif,Cotton,430000,989000,2.30
+Maharashtra,Latur,2019,Kharif,Oilseeds,310000,403000,1.30
+Maharashtra,Latur,2020,Kharif,Oilseeds,320000,448000,1.40
+Maharashtra,Latur,2021,Kharif,Oilseeds,328000,492000,1.50
+Maharashtra,Latur,2022,Kharif,Oilseeds,334000,534400,1.60
+Maharashtra,Latur,2023,Kharif,Oilseeds,340000,578000,1.70
+Maharashtra,Solapur,2019,Rabi,Millets,300000,270000,0.90
+Maharashtra,Solapur,2020,Rabi,Millets,305000,305000,1.00
+Maharashtra,Solapur,2021,Rabi,Millets,310000,310000,1.00
+Maharashtra,Solapur,2022,Rabi,Millets,315000,346500,1.10
+Maharashtra,Solapur,2023,Rabi,Millets,320000,384000,1.20
+Maharashtra,Nashik,2021,Kharif,Maize,142000,454400,3.20
+Maharashtra,Nashik,2022,Kharif,Maize,146000,481800,3.30
+Maharashtra,Nashik,2023,Kharif,Maize,150000,510000,3.40
+West Bengal,Bardhaman,2016,Kharif,Rice,395000,1264000,3.20
+West Bengal,Bardhaman,2017,Kharif,Rice,398000,1313400,3.30
+West Bengal,Bardhaman,2018,Kharif,Rice,402000,1366800,3.40
+West Bengal,Bardhaman,2019,Kharif,Rice,405000,1377000,3.40
+West Bengal,Bardhaman,2020,Kharif,Rice,408000,1428000,3.50
+West Bengal,Bardhaman,2021,Kharif,Rice,410000,1476000,3.60
+West Bengal,Bardhaman,2022,Kharif,Rice,412000,1483200,3.60
+West Bengal,Bardhaman,2023,Kharif,Rice,415000,1535500,3.70
+West Bengal,Murshidabad,2020,Zaid,Rice,185000,684500,3.70
+West Bengal,Murshidabad,2021,Zaid,Rice,188000,714400,3.80
+West Bengal,Murshidabad,2022,Zaid,Rice,190000,741000,3.90
+West Bengal,Murshidabad,2023,Zaid,Rice,192000,768000,4.00
+West Bengal,Nadia,2021,Rabi,Wheat,48000,139200,2.90
+West Bengal,Nadia,2022,Rabi,Wheat,49500,148500,3.00
+West Bengal,Nadia,2023,Rabi,Wheat,51000,158100,3.10
+Madhya Pradesh,Sehore,2016,Rabi,Wheat,232000,788800,3.40
+Madhya Pradesh,Sehore,2017,Rabi,Wheat,240000,840000,3.50
+Madhya Pradesh,Sehore,2018,Rabi,Wheat,245000,882000,3.60
+Madhya Pradesh,Sehore,2019,Rabi,Wheat,252000,932400,3.70
+Madhya Pradesh,Sehore,2020,Rabi,Wheat,258000,980400,3.80
+Madhya Pradesh,Sehore,2021,Rabi,Wheat,262000,1021800,3.90
+Madhya Pradesh,Sehore,2022,Rabi,Wheat,266000,1064000,4.00
+Madhya Pradesh,Sehore,2023,Rabi,Wheat,270000,1107000,4.10
+Madhya Pradesh,Ujjain,2018,Kharif,Oilseeds,432000,518400,1.20
+Madhya Pradesh,Ujjain,2019,Kharif,Oilseeds,440000,572000,1.30
+Madhya Pradesh,Ujjain,2020,Kharif,Oilseeds,448000,627200,1.40
+Madhya Pradesh,Ujjain,2021,Kharif,Oilseeds,452000,678000,1.50
+Madhya Pradesh,Ujjain,2022,Kharif,Oilseeds,456000,684000,1.50
+Madhya Pradesh,Ujjain,2023,Kharif,Oilseeds,460000,736000,1.60
+Madhya Pradesh,Vidisha,2019,Rabi,Pulses,190000,228000,1.20
+Madhya Pradesh,Vidisha,2020,Rabi,Pulses,195000,253500,1.30
+Madhya Pradesh,Vidisha,2021,Rabi,Pulses,198000,277200,1.40
+Madhya Pradesh,Vidisha,2022,Rabi,Pulses,201000,281400,1.40
+Madhya Pradesh,Vidisha,2023,Rabi,Pulses,205000,307500,1.50
+Haryana,Karnal,2018,Rabi,Wheat,172000,842800,4.90
+Haryana,Karnal,2019,Rabi,Wheat,173000,865000,5.00
+Haryana,Karnal,2020,Rabi,Wheat,174000,870000,5.00
+Haryana,Karnal,2021,Rabi,Wheat,175000,892500,5.10
+Haryana,Karnal,2022,Rabi,Wheat,176000,897600,5.10
+Haryana,Karnal,2023,Rabi,Wheat,177000,920400,5.20
+Haryana,Kaithal,2020,Kharif,Rice,158000,553000,3.50
+Haryana,Kaithal,2021,Kharif,Rice,160000,576000,3.60
+Haryana,Kaithal,2022,Kharif,Rice,161000,595700,3.70
+Haryana,Kaithal,2023,Kharif,Rice,163000,619400,3.80
+Haryana,Hisar,2020,Kharif,Cotton,132000,330000,2.50
+Haryana,Hisar,2021,Kharif,Cotton,135000,297000,2.20
+Haryana,Hisar,2022,Kharif,Cotton,138000,276000,2.00
+Haryana,Hisar,2023,Kharif,Cotton,140000,266000,1.90
+Gujarat,Rajkot,2018,Kharif,Oilseeds,340000,680000,2.00
+Gujarat,Rajkot,2019,Kharif,Oilseeds,346000,761200,2.20
+Gujarat,Rajkot,2020,Kharif,Oilseeds,352000,809600,2.30
+Gujarat,Rajkot,2021,Kharif,Oilseeds,358000,859200,2.40
+Gujarat,Rajkot,2022,Kharif,Oilseeds,362000,905000,2.50
+Gujarat,Rajkot,2023,Kharif,Oilseeds,368000,956800,2.60
+Gujarat,Surendranagar,2019,Kharif,Cotton,375000,862500,2.30
+Gujarat,Surendranagar,2020,Kharif,Cotton,380000,912000,2.40
+Gujarat,Surendranagar,2021,Kharif,Cotton,385000,962500,2.50
+Gujarat,Surendranagar,2022,Kharif,Cotton,390000,1014000,2.60
+Gujarat,Surendranagar,2023,Kharif,Cotton,395000,1066500,2.70
+Gujarat,Surat,2021,Whole Year,Sugarcane,92000,7176000,78.00
+Gujarat,Surat,2022,Whole Year,Sugarcane,94000,7426000,79.00
+Gujarat,Surat,2023,Whole Year,Sugarcane,96000,7680000,80.00
+Karnataka,Mandya,2019,Whole Year,Sugarcane,88000,8800000,100.00
+Karnataka,Mandya,2020,Whole Year,Sugarcane,90000,9090000,101.00
+Karnataka,Mandya,2021,Whole Year,Sugarcane,92000,9384000,102.00
+Karnataka,Mandya,2022,Whole Year,Sugarcane,94000,9682000,103.00
+Karnataka,Mandya,2023,Whole Year,Sugarcane,96000,9984000,104.00
+Karnataka,Belagavi,2020,Kharif,Maize,162000,567000,3.50
+Karnataka,Belagavi,2021,Kharif,Maize,165000,594000,3.60
+Karnataka,Belagavi,2022,Kharif,Maize,168000,621600,3.70
+Karnataka,Belagavi,2023,Kharif,Maize,170000,646000,3.80
+Karnataka,Raichur,2021,Kharif,Rice,142000,568000,4.00
+Karnataka,Raichur,2022,Kharif,Rice,145000,594500,4.10
+Karnataka,Raichur,2023,Kharif,Rice,148000,621600,4.20
+Tamil Nadu,Thanjavur,2018,Kharif,Rice,165000,627000,3.80
+Tamil Nadu,Thanjavur,2019,Kharif,Rice,168000,655200,3.90
+Tamil Nadu,Thanjavur,2020,Kharif,Rice,170000,680000,4.00
+Tamil Nadu,Thanjavur,2021,Kharif,Rice,172000,705200,4.10
+Tamil Nadu,Thanjavur,2022,Kharif,Rice,175000,735000,4.20
+Tamil Nadu,Thanjavur,2023,Kharif,Rice,178000,765400,4.30
+Tamil Nadu,Erode,2020,Whole Year,Sugarcane,54000,5670000,105.00
+Tamil Nadu,Erode,2021,Whole Year,Sugarcane,55000,5830000,106.00
+Tamil Nadu,Erode,2022,Whole Year,Sugarcane,56000,5992000,107.00
+Tamil Nadu,Erode,2023,Whole Year,Sugarcane,57500,6210000,108.00
+Tamil Nadu,Salem,2021,Zaid,Millets,74000,162800,2.20
+Tamil Nadu,Salem,2022,Zaid,Millets,76000,174800,2.30
+Tamil Nadu,Salem,2023,Zaid,Millets,78000,187200,2.40
+Andhra Pradesh,East Godavari,2019,Kharif,Rice,225000,900000,4.00
+Andhra Pradesh,East Godavari,2020,Kharif,Rice,228000,934800,4.10
+Andhra Pradesh,East Godavari,2021,Kharif,Rice,230000,966000,4.20
+Andhra Pradesh,East Godavari,2022,Kharif,Rice,232000,997600,4.30
+Andhra Pradesh,East Godavari,2023,Kharif,Rice,235000,1034000,4.40
+Andhra Pradesh,Guntur,2020,Kharif,Cotton,178000,445000,2.50
+Andhra Pradesh,Guntur,2021,Kharif,Cotton,180000,468000,2.60
+Andhra Pradesh,Guntur,2022,Kharif,Cotton,182000,491400,2.70
+Andhra Pradesh,Guntur,2023,Kharif,Cotton,185000,518000,2.80
+Andhra Pradesh,Kurnool,2021,Kharif,Oilseeds,128000,230400,1.80
+Andhra Pradesh,Kurnool,2022,Kharif,Oilseeds,130000,247000,1.90
+Andhra Pradesh,Kurnool,2023,Kharif,Oilseeds,132000,264000,2.00
+Telangana,Nizamabad,2020,Kharif,Rice,162000,615600,3.80
+Telangana,Nizamabad,2021,Kharif,Rice,168000,655200,3.90
+Telangana,Nizamabad,2022,Kharif,Rice,172000,688000,4.00
+Telangana,Nizamabad,2023,Kharif,Rice,176000,721600,4.10
+Telangana,Warangal,2020,Kharif,Cotton,210000,462000,2.20
+Telangana,Warangal,2021,Kharif,Cotton,215000,494500,2.30
+Telangana,Warangal,2022,Kharif,Cotton,218000,523200,2.40
+Telangana,Warangal,2023,Kharif,Cotton,222000,555000,2.50
+Rajasthan,Barmer,2017,Kharif,Millets,860000,516000,0.60
+Rajasthan,Barmer,2018,Kharif,Millets,875000,962500,1.10
+Rajasthan,Barmer,2019,Kharif,Millets,890000,623000,0.70
+Rajasthan,Barmer,2020,Kharif,Millets,900000,1170000,1.30
+Rajasthan,Barmer,2021,Kharif,Millets,905000,724000,0.80
+Rajasthan,Barmer,2022,Kharif,Millets,910000,1183000,1.30
+Rajasthan,Barmer,2023,Kharif,Millets,915000,1281000,1.40
+Rajasthan,Sri Ganganagar,2020,Rabi,Wheat,245000,980000,4.00
+Rajasthan,Sri Ganganagar,2021,Rabi,Wheat,248000,1016800,4.10
+Rajasthan,Sri Ganganagar,2022,Rabi,Wheat,250000,1050000,4.20
+Rajasthan,Sri Ganganagar,2023,Rabi,Wheat,254000,1092200,4.30
+Rajasthan,Nagaur,2020,Kharif,Pulses,275000,302500,1.10
+Rajasthan,Nagaur,2021,Kharif,Pulses,280000,168000,0.60
+Rajasthan,Nagaur,2022,Kharif,Pulses,285000,285000,1.00
+Rajasthan,Nagaur,2023,Kharif,Pulses,290000,319000,1.10
+Bihar,Rohtas,2019,Kharif,Rice,205000,676500,3.30
+Bihar,Rohtas,2020,Kharif,Rice,208000,707200,3.40
+Bihar,Rohtas,2021,Kharif,Rice,210000,735000,3.50
+Bihar,Rohtas,2022,Kharif,Rice,212000,763200,3.60
+Bihar,Rohtas,2023,Kharif,Rice,215000,795500,3.70
+Bihar,Begusarai,2020,Rabi,Maize,82000,459200,5.60
+Bihar,Begusarai,2021,Rabi,Maize,84000,478800,5.70
+Bihar,Begusarai,2022,Rabi,Maize,86000,498800,5.80
+Bihar,Begusarai,2023,Rabi,Maize,88000,519200,5.90
+Bihar,Samastipur,2021,Rabi,Wheat,74000,236800,3.20
+Bihar,Samastipur,2022,Rabi,Wheat,75500,249150,3.30
+Bihar,Samastipur,2023,Rabi,Wheat,77000,261800,3.40
+Odisha,Bargarh,2019,Kharif,Rice,248000,744000,3.00
+Odisha,Bargarh,2020,Kharif,Rice,250000,775000,3.10
+Odisha,Bargarh,2021,Kharif,Rice,252000,806400,3.20
+Odisha,Bargarh,2022,Kharif,Rice,255000,841500,3.30
+Odisha,Bargarh,2023,Kharif,Rice,258000,877200,3.40
+Odisha,Kalahandi,2021,Kharif,Pulses,68000,61200,0.90
+Odisha,Kalahandi,2022,Kharif,Pulses,70000,66500,0.95
+Odisha,Kalahandi,2023,Kharif,Pulses,72000,72000,1.00
+Chhattisgarh,Raipur,2020,Kharif,Rice,235000,705000,3.00
+Chhattisgarh,Raipur,2021,Kharif,Rice,238000,737800,3.10
+Chhattisgarh,Raipur,2022,Kharif,Rice,240000,768000,3.20
+Chhattisgarh,Raipur,2023,Kharif,Rice,242000,798600,3.30
+Chhattisgarh,Durg,2021,Rabi,Pulses,86000,86000,1.00
+Chhattisgarh,Durg,2022,Rabi,Pulses,88000,92400,1.05
+Chhattisgarh,Durg,2023,Rabi,Pulses,90000,99000,1.10
+Jharkhand,Ranchi,2020,Kharif,Rice,142000,340800,2.40
+Jharkhand,Ranchi,2021,Kharif,Rice,145000,362500,2.50
+Jharkhand,Ranchi,2022,Kharif,Rice,147000,323400,2.20
+Jharkhand,Ranchi,2023,Kharif,Rice,149000,372500,2.50
+Assam,Nagaon,2020,Kharif,Rice,192000,460800,2.40
+Assam,Nagaon,2021,Kharif,Rice,194000,485000,2.50
+Assam,Nagaon,2022,Kharif,Rice,196000,509600,2.60
+Assam,Nagaon,2023,Kharif,Rice,198000,534600,2.70
+Kerala,Palakkad,2020,Kharif,Rice,78000,234000,3.00
+Kerala,Palakkad,2021,Kharif,Rice,79000,244900,3.10
+Kerala,Palakkad,2022,Kharif,Rice,80000,256000,3.20
+Kerala,Palakkad,2023,Kharif,Rice,81000,267300,3.30
+Uttarakhand,Udham Singh Nagar,2020,Rabi,Wheat,94000,404200,4.30
+Uttarakhand,Udham Singh Nagar,2021,Rabi,Wheat,95000,418000,4.40
+Uttarakhand,Udham Singh Nagar,2022,Rabi,Wheat,96000,422400,4.40
+Uttarakhand,Udham Singh Nagar,2023,Rabi,Wheat,97000,436500,4.50
+Himachal Pradesh,Kangra,2021,Kharif,Maize,58000,156600,2.70
+Himachal Pradesh,Kangra,2022,Kharif,Maize,59000,165200,2.80
+Himachal Pradesh,Kangra,2023,Kharif,Maize,60000,174000,2.90
+Uttar Pradesh,Gorakhpur,2023,Kharif,Rice,157000,486700,3.10
+Punjab,Ludhiana,2023,Rabi,Wheat,261000,1409400,5.40
+Bihar,Rohtas,2023,Kharif,Rice,215000,795500,3.70
+Assam,Barpeta,2022,Kharif,Rice,124000,,
+Rajasthan,Jaisalmer,2022,Kharif,Millets,,42000,
+Odisha,Koraput,2023,Kharif,Pulses,41000,,
